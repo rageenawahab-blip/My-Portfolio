@@ -2,7 +2,7 @@
 
 A high-performance, responsive portfolio website showcasing my journey as a **MERN Stack Developer**. This project demonstrates advanced DOM manipulation, mobile-first design principles, and seamless third-party API integration.
 
-**🔗 [Live Demo on Vercel](https://your-portfolio-link.vercel.app)**
+**🔗 [Live Demo on Vercel](https://my-portfolio-gray-six-50.vercel.app/)**
 
 ---
 
